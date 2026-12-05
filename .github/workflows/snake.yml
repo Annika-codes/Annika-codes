@@ -19,7 +19,7 @@ jobs:
       - name: Generate snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: ANN-COD
+          github_user_name: Annika-codes
           outputs: |
             output/github-contribution-grid-snake.svg?color_snake=#F48FB1&color_dots=#E3F2FD,#C0DFFA,#90CAF9,#678FB4,#1B2233
             output/github-contribution-grid-snake-dark.svg?color_snake=#F48FB1&color_dots=#1B2233,#384C64,#567696,#73A0C7,#90CAF9
