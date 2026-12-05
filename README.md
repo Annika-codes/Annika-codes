@@ -28,14 +28,15 @@
 <tr>
 <td width="65%" valign="middle">
 
-<ul>
-  <li>🤖 Building ML and Generative AI systems, from data to deployed app.</li>
-  <li>📉 Built an XGBoost model that flags engine failure within 30 cycles (96.2% accuracy).</li>
-  <li>🐍 Working with Python, C, Django, SQL and modern dev tools.</li>
-  <li>⚙️ Learning backend development, system design and distributed systems.</li>
-  <li>🔐 Interested in cybersecurity and emerging technologies.</li>
-</ul>
+### 🤖 Building ML and Generative AI systems, from data to deployed app.
 
+### 📉 Built an XGBoost model that flags engine failure within 30 cycles (96.2% accuracy).
+
+### 🐍 Working with Python, C, Django, SQL and modern dev tools.
+
+### ⚙️ Learning backend development, system design and distributed systems.
+
+### 🔐 Interested in cybersecurity and emerging technologies.
 </td>
 <td width="35%" align="center" valign="middle">
 
