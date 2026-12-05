@@ -30,7 +30,6 @@
 
 <ul>
   <li>🤖 Building ML and Generative AI systems, from data to deployed app.</li>
-  <li></li>
   <li>📉 Built an XGBoost model that flags engine failure within 30 cycles (96.2% accuracy).</li>
   <li>🐍 Working with Python, C, Django, SQL and modern dev tools.</li>
   <li>⚙️ Learning backend development, system design and distributed systems.</li>
