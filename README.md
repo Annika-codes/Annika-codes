@@ -121,8 +121,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ANN-COD&hide_border=true&background=1B2233&ring=F48FB1&fire=90CAF9&currStreakNum=EAF2FF&sideNums=EAF2FF&currStreakLabel=90CAF9&sideLabels=90CAF9&dates=EAF2FF&stroke=90CAF9">
-    <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=ANN-COD&hide_border=true&background=E3F2FD&ring=F48FB1&fire=90CAF9&currStreakNum=1B2233&sideNums=1B2233&currStreakLabel=1B2233&sideLabels=1B2233&dates=1B2233&stroke=90CAF9">
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Annika-codes&hide_border=true&background=1B2233&ring=F48FB1&fire=90CAF9&currStreakNum=EAF2FF&sideNums=EAF2FF&currStreakLabel=90CAF9&sideLabels=90CAF9&dates=EAF2FF&stroke=90CAF9">
+    <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=Annika-codes&hide_border=true&background=E3F2FD&ring=F48FB1&fire=90CAF9&currStreakNum=1B2233&sideNums=1B2233&currStreakLabel=1B2233&sideLabels=1B2233&dates=1B2233&stroke=90CAF9">
   </picture>
 </p>
 
